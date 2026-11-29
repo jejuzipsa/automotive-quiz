@@ -849,7 +849,7 @@
       "오일 쿨러"
     ],
     "answer": 3,
-    "explanation": "오일 펌프는 윤활에 필요한 유량과 압력을 확보한다.",
+    "explanation": "오일 펌프는 윤활유를 공급한다. 실제 압력은 유량, 유로 저항, 오일 점도 및 압력조절 상태에 따라 달라진다.",
     "origin": "original_concept_practice",
     "review_status": "editorial_draft",
     "source_question_id": "original-engine-07"
@@ -866,7 +866,7 @@
       "뜨거운 냉각수 분출"
     ],
     "answer": 4,
-    "explanation": "고온·가압 상태에서는 냉각수가 분출해 화상을 입을 수 있다.",
+    "explanation": "고온·가압 상태에서는 냉각수와 증기가 분출해 화상을 입을 수 있다. 엔진을 충분히 냉각하고 차량 지침을 따른다.",
     "origin": "original_concept_practice",
     "review_status": "editorial_draft",
     "source_question_id": "original-engine-06"
@@ -985,7 +985,7 @@
       "노즐 테스터"
     ],
     "answer": 3,
-    "explanation": "점화 계통의 방전을 지정 방식으로 확인한다.",
+    "explanation": "점화 방전 여부는 제조사가 지정한 정격의 전용 스파크 테스터와 안전 절차로 확인한다.",
     "origin": "original_concept_practice",
     "review_status": "editorial_draft",
     "source_question_id": "auto-made-r01-s01-q07"
@@ -1002,7 +1002,7 @@
       "압축누설 시험"
     ],
     "answer": 4,
-    "explanation": "압축압력 저하의 원인을 누설 경로로 구분한다.",
+    "explanation": "지정 압축상사점과 안전 고정 조건에서 압축 공기를 공급해 누설 경로를 구분한다. 공기압에 의한 엔진 회전에 주의한다.",
     "origin": "original_concept_practice",
     "review_status": "editorial_draft",
     "source_question_id": "auto-made-r01-s01-q11"
@@ -1266,7 +1266,7 @@
     "id": "concept-engine-40",
     "track": "concept",
     "subject": "engine",
-    "question": "정상 작동하는 협대역 지르코니아 산소 센서에서 낮은 출력전압은 상대적으로 (    )한 배기 상태를 나타낸다.",
+    "question": "활성 온도에 도달한 정상 협대역 지르코니아 산소 센서에서 낮은 출력전압은 상대적으로 (    )한 배기 상태를 나타낸다.",
     "choices": [
       "농후",
       "고온",
@@ -1274,7 +1274,7 @@
       "희박"
     ],
     "answer": 4,
-    "explanation": "협대역 센서는 일반적으로 낮은 전압이 희박, 높은 전압이 농후에 대응한다.",
+    "explanation": "정상 활성 상태의 협대역 지르코니아 센서는 낮은 전압이 희박, 높은 전압이 농후에 대응한다. 광대역 센서에 같은 전압 기준을 적용하지 않는다.",
     "origin": "original_concept_practice",
     "review_status": "editorial_draft",
     "source_question_id": "auto-made-r04-s01-q05"
@@ -1385,7 +1385,7 @@
     "id": "concept-engine-47",
     "track": "concept",
     "subject": "engine",
-    "question": "터보차저 축의 축방향 하중을 지지하는 베어링은 (    )이다.",
+    "question": "별도 스러스트 지지부가 있는 저널 베어링식 터보차저에서 축방향 하중을 지지하는 베어링은 (    )이다.",
     "choices": [
       "저널 베어링",
       "휠 베어링",
@@ -1393,7 +1393,7 @@
       "캠 베어링"
     ],
     "answer": 3,
-    "explanation": "스러스트 지지부는 축방향 유격과 관련된다.",
+    "explanation": "스러스트 베어링은 축방향 하중을 지지한다. 볼베어링식은 반경·축방향 지지 기능을 통합할 수 있다.",
     "origin": "original_concept_practice",
     "review_status": "editorial_draft",
     "source_question_id": "auto-made-r06-s01-q02"
@@ -1402,7 +1402,7 @@
     "id": "concept-engine-48",
     "track": "concept",
     "subject": "engine",
-    "question": "터보차저 축의 반경방향을 지지하는 대표 부품은 (    )이다.",
+    "question": "저널 베어링식 터보차저에서 축의 반경방향을 지지하는 부품은 (    )이다.",
     "choices": [
       "스러스트 베어링",
       "밸브 시트",
@@ -1410,7 +1410,7 @@
       "저널 베어링"
     ],
     "answer": 4,
-    "explanation": "저널 베어링은 축의 반경방향 지지에 사용된다.",
+    "explanation": "저널 베어링은 축의 반경방향을 지지한다. 다른 베어링 형식에 동일한 구조를 일반화하지 않는다.",
     "origin": "original_concept_practice",
     "review_status": "editorial_draft",
     "source_question_id": "auto-made-r06-s01-q03"
@@ -1623,7 +1623,7 @@
     "id": "concept-engine-61",
     "track": "concept",
     "subject": "engine",
-    "question": "냉각계통의 누설 여부를 지정 압력으로 확인하는 장비는 (    )이다.",
+    "question": "충분히 냉각한 엔진의 냉각계통에서 누설 여부를 지정 압력으로 확인하는 장비는 (    )이다.",
     "choices": [
       "냉각수 가압 시험기",
       "연료 분무 시험기",
@@ -1631,7 +1631,7 @@
       "압축누설 시험기"
     ],
     "answer": 1,
-    "explanation": "냉각회로의 압력 유지 상태를 확인한다.",
+    "explanation": "엔진이 충분히 냉각된 상태에서 제조사 지정 시험압력과 연결 방법에 따라 압력 유지 상태를 확인한다.",
     "origin": "original_concept_practice",
     "review_status": "editorial_draft",
     "source_question_id": "auto-made-r08-s01-q18"
@@ -1665,7 +1665,7 @@
       "환원"
     ],
     "answer": 3,
-    "explanation": "재생 시 배기온도 상승으로 그을음 산화를 돕는다.",
+    "explanation": "DPF 재생은 포집된 그을음을 산화한다. 능동 재생은 배기온도를 높일 수 있지만 모든 재생이 별도 가열을 필요로 하는 것은 아니다.",
     "origin": "original_concept_practice",
     "review_status": "editorial_draft",
     "source_question_id": "auto-made-r09-s01-q06"
@@ -1682,7 +1682,7 @@
       "바이패스 밸브"
     ],
     "answer": 4,
-    "explanation": "필터 막힘 등에서 윤활유 흐름을 유지하는 데 쓰인다.",
+    "explanation": "필터 전후 압력차가 커지면 우회 유로를 열어 공급 중단 위험을 줄인다. 우회 시 미여과 오일이 흐를 수 있다.",
     "origin": "original_concept_practice",
     "review_status": "editorial_draft",
     "source_question_id": "auto-made-r09-s01-q08"
@@ -1844,7 +1844,7 @@
     "id": "concept-engine-74",
     "track": "concept",
     "subject": "engine",
-    "question": "정상상태 냉각기에서 질량유량 0.05kg/s, 정압비열 1kJ/(kg·K), 온도 감소 60K이고 축일 등의 변화가 없을 때 제거 열전달률은 (    )이다.",
+    "question": "정상상태 냉각기에서 질량유량 0.05kg/s, 정압비열 1kJ/(kg·K), 온도 감소 60K이고 축일과 운동·위치에너지 변화를 무시할 때 제거 열전달률은 (    )이다.",
     "choices": [
       "0.3kW",
       "3kW",
@@ -1852,7 +1852,7 @@
       "30kW"
     ],
     "answer": 2,
-    "explanation": "0.05×1×60=3kJ/s이다.",
+    "explanation": "제거 열전달률의 크기=질량유량×정압비열×온도 감소량=0.05×1×60=3kJ/s=3kW이다.",
     "origin": "original_concept_practice",
     "review_status": "editorial_draft",
     "source_question_id": "original-engine-25"
@@ -5558,7 +5558,7 @@
       "토크 렌치"
     ],
     "answer": 2,
-    "explanation": "외부 실측 압력과 센서 표시값은 동일 조건에서 비교한다.",
+    "explanation": "외부 실측 압력과 ECU 표시값은 같은 운전 조건·측정 위치·압력 기준에서 비교한다. 절대압과 게이지압을 구분한다.",
     "origin": "original_concept_practice",
     "review_status": "editorial_draft",
     "source_question_id": "auto-made-r02-s01-q12"
@@ -5669,7 +5669,7 @@
     "id": "concept-engine-94",
     "track": "concept",
     "subject": "engine",
-    "question": "디젤 기관에서 흡입 공기량이 부족하면 불완전 연소에 따라 (    )가 증가할 수 있다.",
+    "question": "디젤 기관에서 흡입 공기량이 부족하면 불완전 연소로 인해 증가할 수 있는 것은 (    )이다.",
     "choices": [
       "매연",
       "냉각수량",
@@ -5711,7 +5711,7 @@
       "냉매 회수기"
     ],
     "answer": 3,
-    "explanation": "전기 신호만으로 실제 유압을 확정하지 않는다.",
+    "explanation": "저유압 경고 시 안전하게 정차하고 엔진을 정지한다. 정비 단계에서 지정 조건의 압력계로 실압을 확인하며 전기 신호만으로 확정하지 않는다.",
     "origin": "original_concept_practice",
     "review_status": "editorial_draft",
     "source_question_id": "auto-made-r06-s01-q13"
@@ -7003,7 +7003,7 @@
       "응고"
     ],
     "answer": 1,
-    "explanation": "NOx 환원은 질소 성분의 생성을 돕는다.",
+    "explanation": "활성화된 삼원촉매에서 NOx는 환원 반응으로 주로 질소로 전환된다. CO·HC의 산화 반응과 구별한다.",
     "origin": "original_concept_practice",
     "review_status": "editorial_draft",
     "source_question_id": "auto-made-r01-s01-q19"
@@ -7080,7 +7080,7 @@
     "id": "concept-engine-118",
     "track": "concept",
     "subject": "engine",
-    "question": "공회전이 불안정할 때 스로틀 명령과 실제 개도 외에 불필요한 공기가 들어오는 (    )을 확인한다.",
+    "question": "공회전이 불안정할 때 스로틀 명령과 실제 개도 외에 점검할 비정상 공기 유입 경로는 (    )이다.",
     "choices": [
       "배터리 용량",
       "흡기 누설",
@@ -7131,7 +7131,7 @@
     "id": "concept-engine-121",
     "track": "concept",
     "subject": "engine",
-    "question": "정상 협대역 지르코니아 산소 센서에서 상대적으로 높은 전압은 (    )한 배기 상태를 나타낸다.",
+    "question": "활성 온도에 도달한 정상 협대역 지르코니아 산소 센서에서 상대적으로 높은 전압은 (    )한 배기 상태를 나타낸다.",
     "choices": [
       "농후",
       "희박",
@@ -7139,7 +7139,7 @@
       "무온도"
     ],
     "answer": 1,
-    "explanation": "센서 활성 조건에서 농후·희박 변화에 반응한다.",
+    "explanation": "활성 상태의 협대역 지르코니아 센서는 높은 전압이 농후, 낮은 전압이 희박에 대응한다. 센서 형식별 해석은 다르다.",
     "origin": "original_concept_practice",
     "review_status": "editorial_draft",
     "source_question_id": "auto-made-r04-s01-q05"
@@ -7615,7 +7615,7 @@
       "토크 렌치"
     ],
     "answer": 1,
-    "explanation": "점화 2차 회로는 지정 절연 측정 픽업이 필요하다.",
+    "explanation": "점화 2차 파형은 해당 전압 정격의 절연 픽업 또는 전용 프로브로 관찰한다. 일반 저전압 프로브를 직접 연결하지 않는다.",
     "origin": "original_concept_practice",
     "review_status": "editorial_draft",
     "source_question_id": "auto-made-r09-s01-q12"
