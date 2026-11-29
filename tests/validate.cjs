@@ -139,3 +139,11 @@ console.log("PASS: separate expected/concept manifest, 720 additional rotation r
  for(const p of audit.items){const m=p.id.match(/^auto-made-r(0[1-9])-s01-q(\d{2})$/);assert.ok(m);const prefix=m[1]==="01"?"":"round"+m[1]+"/";const q=JSON.parse(read("data/past/drafts/"+prefix+"engine.json")).find(x=>x.id===p.id),e=JSON.parse(read("data/explanations/drafts/"+prefix+"engine.json")).find(x=>x.id===p.id);assert.ok(q&&e);assert.deepEqual(p.before,{question:q.question,choices:q.choices,answer:q.answer,reason:e.reason});assert.equal(p.after.answer,q.answer);assert.equal(p.after.choices.length,4);assert.equal(new Set(p.after.choices).size,4);assert.ok(p.after.reason.trim());}
  const q=JSON.parse(read("data/rotation/light/engine.json")).find(q=>q.id===audit.light_followup.id);for(const k of ["question","choices","answer","explanation"])assert.deepEqual(q[k],audit.light_followup.after[k]);
 }
+
+// Legacy engine review: retain original answers, status and source explanation.
+{
+ const audit=JSON.parse(read("data/qa/engine-legacy-review-20261129.json"));assert.equal(audit.expected_screened,28);assert.equal(audit.legacy_screened_text,160);assert.equal(audit.changes.length,25);
+ const all=Object.keys(audit.hold_by_date).flatMap(d=>JSON.parse(read("past-exam/data/"+d+".json")).questions);const engine=all.filter(q=>q.original_subject==="legacy_engine"),map=new Map(engine.map(q=>[q.id,q]));assert.equal(all.length,640);assert.equal(all.filter(q=>q.review.status==="hold").length,72);assert.equal(engine.length,160);assert.equal(engine.filter(q=>q.review.status==="hold").length,23);
+ for(const q of engine.filter(q=>q.review.status==="hold"))assert.ok(q.review.study_explanation&&q.review.study_explanation.trim());
+ for(const c of audit.changes){const q=map.get(c.id);assert.ok(q);assert.equal(q.review.status,c.status);assert.equal(q.answer,c.answer);assert.equal(q.review.study_explanation,c.after);assert.equal(q.answer,q.review.source_answer);}
+}

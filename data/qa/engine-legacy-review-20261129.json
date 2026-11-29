@@ -1,0 +1,245 @@
+{
+  "base": "2c73b1ae24459873f896184a1d08b7db8512878a",
+  "expected_screened": 28,
+  "expected_changed": 0,
+  "legacy_screened_text": 160,
+  "statuses": {
+    "explanation_revised": 32,
+    "preliminary_supported": 105,
+    "hold": 23
+  },
+  "hold_by_date": {
+    "2020-08-22": 3,
+    "2020-06-06": 3,
+    "2019-08-04": 3,
+    "2019-04-27": 3,
+    "2019-03-03": 2,
+    "2018-08-19": 3,
+    "2018-04-28": 4,
+    "2018-03-04": 2
+  },
+  "changes": [
+    {
+      "id": "legacy-2020-08-22-q23",
+      "status": "hold",
+      "answer": 3,
+      "before": null,
+      "after": "2000rpm에서는 1ms당 12°이다. 최고압력은 상사점 후 12°, 착화는 그보다 1ms 앞인 상사점(0°), 분사 개시는 다시 1ms 앞인 상사점 전 12°이다. 출처의 3번은 분사 개시를 계산한 결과이지 착화 시기가 아니다. 보기에는 착화 시기 0°가 없어 공식 정오표 확인 전 채점 보류한다.",
+      "reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S2451904922001597"
+      ]
+    },
+    {
+      "id": "legacy-2020-08-22-q25",
+      "status": "hold",
+      "answer": 4,
+      "before": null,
+      "after": "정기검사와 정밀검사는 검사 방식과 연료에 따라 항목이 다르다. 경유차 부하검사에 출력 관련 측정이 포함될 수 있으므로 원본 해설의 일괄 제외 설명은 암기하지 않는다. 2020-08-22 시행 별표와 검사방법 확인 전 정답 확정 보류.",
+      "reference_urls": []
+    },
+    {
+      "id": "legacy-2020-08-22-q32",
+      "status": "explanation_revised",
+      "answer": 4,
+      "before": "연료 열량을 100으로 두면 냉각수와 배기·복사 손실을 뺀 열량은 40이다. 기계효율 0.85를 곱하면 정미 열효율은 40%×0.85=34%이다. 원본 해설은 무관한 가스 압력 문제이다.",
+      "after": "출제 의도는 냉각수·배기·복사 손실을 뺀 40%를 도시 열효율로 간주하여 기계효율 85%를 곱하는 것이다. 0.40×0.85=34%. 단, 제시 손실의 분류가 도시 일과 일치하고 기계손실이 중복 포함되지 않는다는 가정이 필요하다. 실제 열수지에서는 손실 정의를 확인한다.",
+      "reference_urls": []
+    },
+    {
+      "id": "legacy-2020-08-22-q36",
+      "status": "hold",
+      "answer": 3,
+      "before": null,
+      "after": "현행 자동차관리법 시행규칙 제57조의2는 최고속도 60km/h 이하 및 차량 총중량 1,361kg 이하로 규정한다. 2020-10-16 시행본에서도 동일한 문구를 확인했으나 시험일 2020-08-22 시행본과 공식 답안 확인은 남아 있으므로 채점 보류를 유지한다.",
+      "reference_urls": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20201016&joNo=013100&lsiSeq=222563&urlMode=lsInfoP",
+        "https://www.law.go.kr/LSW/lsInfoR.do?chrClsCd=010202&efYd=20261002&lsiSeq=290943"
+      ]
+    },
+    {
+      "id": "legacy-2020-06-06-q21",
+      "status": "hold",
+      "answer": 2,
+      "before": null,
+      "after": "2020-04-03 시행 대기환경보전법 제63조 제5항에서 정밀검사 기준·방법·항목을 환경부령으로 정한다고 규정했다. 이 조문은 출처의 2번을 뒷받침한다. 현행 부령 명칭은 기후에너지환경부령으로 변경되었으므로 시험 당시 명칭과 구분한다. 공식 확정답안 확인 전 보류 상태는 유지한다.",
+      "reference_urls": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20200403&lsiSeq=208235",
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1033584771"
+      ]
+    },
+    {
+      "id": "legacy-2020-06-06-q22",
+      "status": "hold",
+      "answer": 2,
+      "before": null,
+      "after": "베이퍼라이저 압력과 측정 조건은 제조사·형식별로 다르다. LPG 계통은 가연성 연료와 압력을 다루므로 출처의 '반드시 시동을 켠 상태' 설명이나 압력 수치를 보편적인 정비 절차로 사용하지 않는다. 해당 장치 정비지침 확인 전 채점 보류.",
+      "reference_urls": []
+    },
+    {
+      "id": "legacy-2020-06-06-q32",
+      "status": "hold",
+      "answer": 3,
+      "before": null,
+      "after": "출처에는 3번과 4번이 실제 시험에서 모두 정답 처리됐다는 기록이 있다. MAP 센서는 흡기 매니폴드 절대압을 측정하지만 원문의 '스로틀 압력 센서'가 어떤 장치를 뜻하는지는 확정할 수 없다. 공식 복수정답표 확인 전 단일 정답 확정 보류.",
+      "reference_urls": []
+    },
+    {
+      "id": "legacy-2019-08-04-q22",
+      "status": "hold",
+      "answer": 2,
+      "before": null,
+      "after": "배기소음 측정의 목표 회전수, 운전 시간 및 측정 조건은 시험 당시 검사 규정에 따라 확인해야 한다. 출처의 4초를 현행 검사에 그대로 적용하지 않는다. 당시 조문과 그림 원본 대조 전 채점 보류.",
+      "reference_urls": []
+    },
+    {
+      "id": "legacy-2019-08-04-q27",
+      "status": "hold",
+      "answer": 4,
+      "before": null,
+      "after": "가솔린의 점도·유동성은 온도와 조성에 영향을 받는다. 온도와 유동성이 단순 비례하거나 전혀 무관하다고 일반화할 수 없다. 연료 구비조건에 대한 출제 교재의 정의 확인 전 보류.",
+      "reference_urls": []
+    },
+    {
+      "id": "legacy-2019-08-04-q33",
+      "status": "hold",
+      "answer": 2,
+      "before": null,
+      "after": "배기소음 허용치는 차량 분류와 제작 시기 및 검사일 적용 규정에 따라 확인한다. 출처의 100dB를 현행 모든 차량에 적용하지 않는다. 시험 당시 기준표 및 확정답안 확인 전 보류.",
+      "reference_urls": []
+    },
+    {
+      "id": "legacy-2019-04-27-q24",
+      "status": "hold",
+      "answer": 3,
+      "before": null,
+      "after": "압력 센서의 압저항식과 노크 센서의 압전식은 동일한 원리가 아니다. 가속페달 위치 센서에도 가변저항식과 비접촉 홀 방식이 있다. 각 센서의 실제 소자 형식이 지정되지 않아 단일 정답을 확정할 수 없다.",
+      "reference_urls": [
+        "https://www.bosch-motorsport.com/technology-and-innovation/product-highlights/sensors/",
+        "https://www.bosch-mobility.com/en/solutions/air-management/accelerator-pedal-module/"
+      ]
+    },
+    {
+      "id": "legacy-2019-04-27-q25",
+      "status": "hold",
+      "answer": 3,
+      "before": null,
+      "after": "보기 2의 gf/cm는 압력 단위가 아니며, 보기 3의 압력 상승을 정상으로 간주하는 설명도 부적절하다. 캡 검사에는 제조사 지정 시험압력과 압력 유지 기준을 적용하고 고온 가압 상태에서는 개방하지 않는다. 원문 단위 및 정오표 확인 전 보류.",
+      "reference_urls": []
+    },
+    {
+      "id": "legacy-2019-04-27-q27",
+      "status": "hold",
+      "answer": 2,
+      "before": null,
+      "after": "LPG 용기 밸브의 결합 구조 및 안전 기준은 용기 형식과 적용 시점에 따라 확인해야 한다. 원본 해설을 실제 밸브 설치나 가스 방출 작업의 지침으로 사용하지 않는다. 당시 안전기준·형식 도면 확보 전 보류.",
+      "reference_urls": []
+    },
+    {
+      "id": "legacy-2019-03-03-q29",
+      "status": "hold",
+      "answer": 1,
+      "before": null,
+      "after": "시료 채취관의 위치·삽입 깊이 등은 시험일 적용 매연 검사방법과 측정 장비의 규격을 확인해야 한다. 출처 해설의 5mm 및 5cm를 검증된 정비·검사 수치로 사용하지 않는다. 그림과 당시 규정 대조 전 보류.",
+      "reference_urls": []
+    },
+    {
+      "id": "legacy-2019-03-03-q36",
+      "status": "hold",
+      "answer": 4,
+      "before": null,
+      "after": "동기분사는 엔진 위치 신호에 맞춰 분사하는 방식이다. 실제 분사각은 순차·그룹 제어 방식, 부하, 회전수 및 제작사 전략에 따라 다르다. 모든 MPI가 배기행정 말에 분사한다고 일반화할 수 없어 보류.",
+      "reference_urls": []
+    },
+    {
+      "id": "legacy-2018-08-19-q23",
+      "status": "hold",
+      "answer": 3,
+      "before": null,
+      "after": "LPG 액상 충전 제한은 열팽창 여유 공간 확보와 관련된다. 출처의 85%를 모든 차량용 LPG 용기나 현행 기준으로 적용하지 않는다. 시험일 시행 규정 및 용기 형식의 확인 전 채점 보류.",
+      "reference_urls": []
+    },
+    {
+      "id": "legacy-2018-08-19-q25",
+      "status": "hold",
+      "answer": 3,
+      "before": null,
+      "after": "통상 배출가스 측정에는 지정 온도와 운전조건이 필요하다. 다만 정확한 무부하 검사 준비 절차는 2018-08-19 시행 규정 및 대상 차량에 따라 확인해야 한다. 원본 답안은 보류.",
+      "reference_urls": []
+    },
+    {
+      "id": "legacy-2018-08-19-q40",
+      "status": "hold",
+      "answer": 1,
+      "before": null,
+      "after": "CO 2.2%라는 실측값만으로 해당 차량의 법적 합격 여부를 확정할 수 없다. 2007년 11월 제작 차량의 분류와 2018-08-19 시행 무부하 검사 허용기준을 확인해야 한다. 출처의 1.0%는 검증 전 보류.",
+      "reference_urls": []
+    },
+    {
+      "id": "legacy-2018-04-28-q24",
+      "status": "hold",
+      "answer": 1,
+      "before": null,
+      "after": "출처는 규정 개정 전 문항임을 표시한다. 그림의 차종·제작일 구분과 2018-04-28 시행 소음허용기준을 대조해야 한다. 원본 해설은 다른 제작일 조건을 언급하므로 현재 기준으로 암기하지 않는다.",
+      "reference_urls": []
+    },
+    {
+      "id": "legacy-2018-04-28-q27",
+      "status": "hold",
+      "answer": 3,
+      "before": null,
+      "after": "흡기온도가 낮으면 동일 압력에서 공기밀도가 높아질 수 있으나 목표 공연비가 반드시 증가하지 않는다. IAT는 속도밀도 방식의 공기량 추정에 관여할 수 있어 기본 분사량과 보정량 구분도 제어 방식에 따라 달라진다. 1번·3번 모두 문제가 될 수 있어 보류.",
+      "reference_urls": []
+    },
+    {
+      "id": "legacy-2018-04-28-q29",
+      "status": "hold",
+      "answer": 1,
+      "before": null,
+      "after": "EGR 검사와 촉매 부착 검사는 일반적으로 별개 계통이지만 법적 관능·기능검사 항목은 2018-04-28 시행 규정에 따라 확인한다. 공식 기준 확인 전 채점 보류.",
+      "reference_urls": []
+    },
+    {
+      "id": "legacy-2018-04-28-q34",
+      "status": "hold",
+      "answer": 4,
+      "before": null,
+      "after": "벽면 온도가 일정하다는 사실만으로 기체 온도가 일정한 등온 압축이라고 할 수 없다. 이상기체의 내부에너지는 기체 온도에 따라 변하며, 열과 일의 관계는 열전달 및 압축 과정 조건이 있어야 확정할 수 있다. 등온 압축을 추가로 가정하면 내부에너지는 일정하고 열이 방출되지만 원문 조건만으로는 단일 정답을 확정할 수 없다.",
+      "reference_urls": []
+    },
+    {
+      "id": "legacy-2018-03-04-q24",
+      "status": "explanation_revised",
+      "answer": 3,
+      "before": "엔진 출구 NOx는 일반적으로 이론 공연비 부근에서 약간 희박한 조건에 걸쳐 높고 농후 또는 매우 희박할 때 감소한다. 촉매 후 배출량과 구별한다.",
+      "after": "공기과잉률 λ=실제 공급 공기량/이론 공기량(또는 실제 공연비/이론 공연비)이다. λ=1은 이론 혼합비, 1보다 크면 희박, 1보다 작으면 농후이다. 엔진 출구 NOx는 이론 공연비 부근에서 약간 희박한 조건에서 높아질 수 있으며 촉매 후 배출량과 구별한다. 따라서 출처의 3번이 틀린 설명이다.",
+      "reference_urls": []
+    },
+    {
+      "id": "legacy-2018-03-04-q29",
+      "status": "hold",
+      "answer": 2,
+      "before": null,
+      "after": "배기소음 검사 시간 및 회전수는 시험 당시 적용 소음측정방법의 문구와 그림을 대조해야 한다. 출처의 4초를 현행 기준으로 암기하지 않는다. 확인 전 채점 보류.",
+      "reference_urls": []
+    },
+    {
+      "id": "legacy-2018-03-04-q38",
+      "status": "hold",
+      "answer": 2,
+      "before": null,
+      "after": "CO·HC·공기과잉률의 판독 단위와 평균 처리 방법은 2018-03-04 시행 저속공회전 검사 규정에 따라 확인해야 한다. 출처의 0.01 단위 설명은 해당 규정 원문 확인 전 확정하지 않는다.",
+      "reference_urls": []
+    }
+  ],
+  "asset_ids_pending_visual_check": [
+    "legacy-2019-08-04-q22",
+    "legacy-2019-04-27-q29",
+    "legacy-2019-04-27-q33",
+    "legacy-2019-03-03-q24",
+    "legacy-2019-03-03-q29",
+    "legacy-2019-03-03-q31",
+    "legacy-2018-04-28-q24",
+    "legacy-2018-03-04-q29"
+  ],
+  "limitations": "160 text records and stored choices, answer and effective explanation reviewed; original image contents not visually reverified. Historical law excerpts verified selectively; official answer keys and independent expert review not complete. All 23 engine hold statuses retained. Existing source text, choices, answer, source explanation and asset references unchanged."
+}
