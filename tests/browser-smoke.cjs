@@ -410,6 +410,7 @@ async function testDevice(browser,name,viewport,mobile){
     const summary=await page.locator("#summary").textContent();
     assert.ok(summary.includes("2/80"));assert.ok(summary.includes("1/"+(80-heldCount)));
     await page.locator("#wrong").click();assert.equal(await page.locator(".review-item").count(),79);
+    const heldReviews=page.locator(".review-item").filter({has:page.locator("h3",{hasText:"채점 보류"})});assert.equal(await heldReviews.count(),heldCount);assert.equal(await heldReviews.locator(".correct,.incorrect").count(),0);
     roundRequests.length=0;await page.reload();await page.locator("#lastResult").waitFor();await page.locator("#lastResult").click();await page.locator("#results").waitFor();
     assert.ok((await page.locator("#summary").textContent()).includes("1/"+(80-heldCount)));
     assert.deepEqual(roundRequests,["2020-08-22"],"result loads only its round");
