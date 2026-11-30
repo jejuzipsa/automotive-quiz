@@ -161,3 +161,9 @@ console.log("PASS: separate expected/concept manifest, 720 additional rotation r
  const a=JSON.parse(read("data/qa/chassis-light-review-20261130-batch1.json")),qs=JSON.parse(read("data/rotation/light/chassis.json")),map=new Map(qs.map(q=>[q.id,q]));assert.equal(a.screened,40);assert.equal(a.changed,40);assert.equal(a.changes.length,40);assert.equal(new Set(a.changes.map(c=>c.id)).size,40);assert.equal(qs.length,180);
  for(const c of a.changes){const q=map.get(c.id);assert.ok(q&&q.round>=1&&q.round<=2);for(const k of ["question","choices","answer","explanation"])assert.deepEqual(q[k],c.after[k]);assert.equal(c.before.answer,c.after.answer);assert.equal(q.source_question_id,c.source_question_id);}
 }
+
+// Chassis review batch 2: ledger consistency and stable answer positions.
+{
+ const a=JSON.parse(read("data/qa/chassis-light-review-20261130-batch2.json")),qs=JSON.parse(read("data/rotation/light/chassis.json")),map=new Map(qs.map(q=>[q.id,q]));assert.equal(a.screened,60);assert.equal(a.changed,58);assert.equal(a.changes.length,a.changed);assert.equal(new Set(a.changes.map(c=>c.id)).size,a.changed);
+ for(const c of a.changes){const q=map.get(c.id);assert.ok(q&&q.round>=3&&q.round<=5);for(const k of ["question","choices","answer","explanation"])assert.deepEqual(q[k],c.after[k]);assert.equal(c.before.answer,c.after.answer);assert.equal(q.source_question_id,c.source_question_id);}
+}
