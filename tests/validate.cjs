@@ -167,3 +167,9 @@ console.log("PASS: separate expected/concept manifest, 720 additional rotation r
  const a=JSON.parse(read("data/qa/chassis-light-review-20261130-batch2.json")),qs=JSON.parse(read("data/rotation/light/chassis.json")),map=new Map(qs.map(q=>[q.id,q]));assert.equal(a.screened,60);assert.equal(a.changed,58);assert.equal(a.changes.length,a.changed);assert.equal(new Set(a.changes.map(c=>c.id)).size,a.changed);
  for(const c of a.changes){const q=map.get(c.id);assert.ok(q&&q.round>=3&&q.round<=5);for(const k of ["question","choices","answer","explanation"])assert.deepEqual(q[k],c.after[k]);assert.equal(c.before.answer,c.after.answer);assert.equal(q.source_question_id,c.source_question_id);}
 }
+
+// Chassis review batch 3: verify corrected rows and stable identities.
+{
+ const a=JSON.parse(read("data/qa/chassis-light-review-20261130-batch3.json")),qs=JSON.parse(read("data/rotation/light/chassis.json")),map=new Map(qs.map(q=>[q.id,q]));assert.equal(a.screened,80);assert.equal(a.changed,76);assert.equal(a.changes.length,a.changed);assert.equal(new Set([...a.changes.map(c=>c.id),...a.unchanged]).size,80);assert.equal(qs.length,180);
+ for(const c of a.changes){const q=map.get(c.id);assert.ok(q&&q.round>=6&&q.round<=9);for(const k of ["question","choices","answer","explanation"])assert.deepEqual(q[k],c.after[k]);assert.equal(c.before.answer,c.after.answer);assert.equal(q.source_question_id,c.source_question_id);}
+}
