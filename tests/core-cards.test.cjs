@@ -16,3 +16,11 @@ for(const [s,n] of Object.entries(counts)){
  });
 }
 console.log("PASS automotive core cards "+bank.cards.length+" source-linked cards");
+
+// Ensure the revised engine cards and shared note points use the same reviewed text.
+{
+ const a=read("data/qa/engine-learning-material-review-20261130.json"),map=new Map(bank.cards.map(c=>[c.id,c]));assert.equal(a.card_changes.length,19);
+ const notes=require("../hand-note/model.js").buildNotes(JSON.parse(JSON.stringify(bank))),engine=notes.find(n=>n.code==="engine"),points=new Map(engine.pages.flatMap(p=>p.points.map(x=>[x.id,x])));
+ assert.equal(engine.pages.length,29);assert.equal(points.size,105);
+ for(const r of a.card_changes){const c=map.get(r.id),p=points.get(r.id);assert.ok(c&&p);assert.equal(JSON.stringify(c.bullets),JSON.stringify(r.after.bullets));assert.equal(c.formula,r.after.formula);assert.equal(JSON.stringify(p.lines),JSON.stringify([...new Set(c.bullets)]));assert.equal(p.formula,c.formula||"");}
+}

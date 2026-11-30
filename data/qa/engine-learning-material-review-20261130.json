@@ -1,0 +1,1169 @@
+{
+  "base": "bf4b3773c52d3106dcab8716ba11cc39a4db8f55",
+  "concept_screened": 200,
+  "cards_screened": 105,
+  "notes_reviewed_by_model": true,
+  "diagram_source_reviewed": 5,
+  "concept_changes": [
+    {
+      "id": "concept-engine-15",
+      "reason": "펌프 유량과 압력 형성 구분",
+      "reference_urls": [],
+      "before": {
+        "question": "엔진의 윤활 경로에 오일을 압송하는 부품은 (    )이다.",
+        "choices": [
+          "오일 필터",
+          "오일 팬",
+          "오일 펌프",
+          "오일 쿨러"
+        ],
+        "answer": 3,
+        "explanation": "오일 펌프는 윤활에 필요한 유량과 압력을 확보한다."
+      },
+      "after": {
+        "question": "엔진의 윤활 경로에 오일을 압송하는 부품은 (    )이다.",
+        "choices": [
+          "오일 필터",
+          "오일 팬",
+          "오일 펌프",
+          "오일 쿨러"
+        ],
+        "answer": 3,
+        "explanation": "오일 펌프는 윤활유를 공급한다. 실제 압력은 유량, 유로 저항, 오일 점도 및 압력조절 상태에 따라 달라진다."
+      }
+    },
+    {
+      "id": "concept-engine-16",
+      "reason": "고온 가압 안전",
+      "reference_urls": [
+        "https://ownersmanual.hyundai.com/full_webhelp/CN7/2025/en_GN/iddca2ff1a9de.html"
+      ],
+      "before": {
+        "question": "고온의 가압 냉각계통을 개방할 때 발생할 수 있는 위험은 (    )이다.",
+        "choices": [
+          "연료 역류",
+          "배기 역화",
+          "흡기 압력 상승",
+          "뜨거운 냉각수 분출"
+        ],
+        "answer": 4,
+        "explanation": "고온·가압 상태에서는 냉각수가 분출해 화상을 입을 수 있다."
+      },
+      "after": {
+        "question": "고온의 가압 냉각계통을 개방할 때 발생할 수 있는 위험은 (    )이다.",
+        "choices": [
+          "연료 역류",
+          "배기 역화",
+          "흡기 압력 상승",
+          "뜨거운 냉각수 분출"
+        ],
+        "answer": 4,
+        "explanation": "고온·가압 상태에서는 냉각수와 증기가 분출해 화상을 입을 수 있다. 엔진을 충분히 냉각하고 차량 지침을 따른다."
+      }
+    },
+    {
+      "id": "concept-engine-23",
+      "reason": "고전압 정격 시험기",
+      "reference_urls": [],
+      "before": {
+        "question": "점화 방전의 발생 여부를 확인하는 전용 시험기는 (    )이다.",
+        "choices": [
+          "압축압력 게이지",
+          "연료압 게이지",
+          "스파크 테스터",
+          "노즐 테스터"
+        ],
+        "answer": 3,
+        "explanation": "점화 계통의 방전을 지정 방식으로 확인한다."
+      },
+      "after": {
+        "question": "점화 방전의 발생 여부를 확인하는 전용 시험기는 (    )이다.",
+        "choices": [
+          "압축압력 게이지",
+          "연료압 게이지",
+          "스파크 테스터",
+          "노즐 테스터"
+        ],
+        "answer": 3,
+        "explanation": "점화 방전 여부는 제조사가 지정한 정격의 전용 스파크 테스터와 안전 절차로 확인한다."
+      }
+    },
+    {
+      "id": "concept-engine-24",
+      "reason": "누설시험 안전 고정",
+      "reference_urls": [],
+      "before": {
+        "question": "실린더에 공기를 공급하여 누설 경로를 찾는 시험은 (    )이다.",
+        "choices": [
+          "오일압력 시험",
+          "냉각수 가압 시험",
+          "인젝터 분무 시험",
+          "압축누설 시험"
+        ],
+        "answer": 4,
+        "explanation": "압축압력 저하의 원인을 누설 경로로 구분한다."
+      },
+      "after": {
+        "question": "실린더에 공기를 공급하여 누설 경로를 찾는 시험은 (    )이다.",
+        "choices": [
+          "오일압력 시험",
+          "냉각수 가압 시험",
+          "인젝터 분무 시험",
+          "압축누설 시험"
+        ],
+        "answer": 4,
+        "explanation": "지정 압축상사점과 안전 고정 조건에서 압축 공기를 공급해 누설 경로를 구분한다. 공기압에 의한 엔진 회전에 주의한다."
+      }
+    },
+    {
+      "id": "concept-engine-40",
+      "reason": "활성 온도 및 광대역 구분",
+      "reference_urls": [
+        "https://www.bosch-mobility.com/en/solutions/exhaust-gas-treatment/switching-type-lambda-sensor/"
+      ],
+      "before": {
+        "question": "정상 작동하는 협대역 지르코니아 산소 센서에서 낮은 출력전압은 상대적으로 (    )한 배기 상태를 나타낸다.",
+        "choices": [
+          "농후",
+          "고온",
+          "고압",
+          "희박"
+        ],
+        "answer": 4,
+        "explanation": "협대역 센서는 일반적으로 낮은 전압이 희박, 높은 전압이 농후에 대응한다."
+      },
+      "after": {
+        "question": "활성 온도에 도달한 정상 협대역 지르코니아 산소 센서에서 낮은 출력전압은 상대적으로 (    )한 배기 상태를 나타낸다.",
+        "choices": [
+          "농후",
+          "고온",
+          "고압",
+          "희박"
+        ],
+        "answer": 4,
+        "explanation": "정상 활성 상태의 협대역 지르코니아 센서는 낮은 전압이 희박, 높은 전압이 농후에 대응한다. 광대역 센서에 같은 전압 기준을 적용하지 않는다."
+      }
+    },
+    {
+      "id": "concept-engine-47",
+      "reason": "저널식 구조 한정",
+      "reference_urls": [
+        "https://www.garrettmotion.com/knowledge-center-category/turbo-replacement/turbocharger-bearing-systems/"
+      ],
+      "before": {
+        "question": "터보차저 축의 축방향 하중을 지지하는 베어링은 (    )이다.",
+        "choices": [
+          "저널 베어링",
+          "휠 베어링",
+          "스러스트 베어링",
+          "캠 베어링"
+        ],
+        "answer": 3,
+        "explanation": "스러스트 지지부는 축방향 유격과 관련된다."
+      },
+      "after": {
+        "question": "별도 스러스트 지지부가 있는 저널 베어링식 터보차저에서 축방향 하중을 지지하는 베어링은 (    )이다.",
+        "choices": [
+          "저널 베어링",
+          "휠 베어링",
+          "스러스트 베어링",
+          "캠 베어링"
+        ],
+        "answer": 3,
+        "explanation": "스러스트 베어링은 축방향 하중을 지지한다. 볼베어링식은 반경·축방향 지지 기능을 통합할 수 있다."
+      }
+    },
+    {
+      "id": "concept-engine-48",
+      "reason": "저널식 구조 한정",
+      "reference_urls": [
+        "https://www.garrettmotion.com/knowledge-center-category/turbo-replacement/turbocharger-bearing-systems/"
+      ],
+      "before": {
+        "question": "터보차저 축의 반경방향을 지지하는 대표 부품은 (    )이다.",
+        "choices": [
+          "스러스트 베어링",
+          "밸브 시트",
+          "피스톤 핀",
+          "저널 베어링"
+        ],
+        "answer": 4,
+        "explanation": "저널 베어링은 축의 반경방향 지지에 사용된다."
+      },
+      "after": {
+        "question": "저널 베어링식 터보차저에서 축의 반경방향을 지지하는 부품은 (    )이다.",
+        "choices": [
+          "스러스트 베어링",
+          "밸브 시트",
+          "피스톤 핀",
+          "저널 베어링"
+        ],
+        "answer": 4,
+        "explanation": "저널 베어링은 축의 반경방향을 지지한다. 다른 베어링 형식에 동일한 구조를 일반화하지 않는다."
+      }
+    },
+    {
+      "id": "concept-engine-61",
+      "reason": "냉각 후 지정 시험압력",
+      "reference_urls": [
+        "https://ownersmanual.hyundai.com/full_webhelp/CN7/2025/en_GN/iddca2ff1a9de.html"
+      ],
+      "before": {
+        "question": "냉각계통의 누설 여부를 지정 압력으로 확인하는 장비는 (    )이다.",
+        "choices": [
+          "냉각수 가압 시험기",
+          "연료 분무 시험기",
+          "점화 파형 시험기",
+          "압축누설 시험기"
+        ],
+        "answer": 1,
+        "explanation": "냉각회로의 압력 유지 상태를 확인한다."
+      },
+      "after": {
+        "question": "충분히 냉각한 엔진의 냉각계통에서 누설 여부를 지정 압력으로 확인하는 장비는 (    )이다.",
+        "choices": [
+          "냉각수 가압 시험기",
+          "연료 분무 시험기",
+          "점화 파형 시험기",
+          "압축누설 시험기"
+        ],
+        "answer": 1,
+        "explanation": "엔진이 충분히 냉각된 상태에서 제조사 지정 시험압력과 연결 방법에 따라 압력 유지 상태를 확인한다."
+      }
+    },
+    {
+      "id": "concept-engine-63",
+      "reason": "능동·수동 재생 구분",
+      "reference_urls": [
+        "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100LFHF.TXT"
+      ],
+      "before": {
+        "question": "DPF 재생에서 포집된 가연성 그을음을 줄이는 주요 반응은 (    )이다.",
+        "choices": [
+          "응축",
+          "흡착",
+          "산화",
+          "환원"
+        ],
+        "answer": 3,
+        "explanation": "재생 시 배기온도 상승으로 그을음 산화를 돕는다."
+      },
+      "after": {
+        "question": "DPF 재생에서 포집된 가연성 그을음을 줄이는 주요 반응은 (    )이다.",
+        "choices": [
+          "응축",
+          "흡착",
+          "산화",
+          "환원"
+        ],
+        "answer": 3,
+        "explanation": "DPF 재생은 포집된 그을음을 산화한다. 능동 재생은 배기온도를 높일 수 있지만 모든 재생이 별도 가열을 필요로 하는 것은 아니다."
+      }
+    },
+    {
+      "id": "concept-engine-64",
+      "reason": "바이패스 미여과유",
+      "reference_urls": [],
+      "before": {
+        "question": "오일 필터의 압력차가 커질 때 우회 유로를 여는 부품은 (    )이다.",
+        "choices": [
+          "서모스탯",
+          "PCV 밸브",
+          "웨이스트게이트",
+          "바이패스 밸브"
+        ],
+        "answer": 4,
+        "explanation": "필터 막힘 등에서 윤활유 흐름을 유지하는 데 쓰인다."
+      },
+      "after": {
+        "question": "오일 필터의 압력차가 커질 때 우회 유로를 여는 부품은 (    )이다.",
+        "choices": [
+          "서모스탯",
+          "PCV 밸브",
+          "웨이스트게이트",
+          "바이패스 밸브"
+        ],
+        "answer": 4,
+        "explanation": "필터 전후 압력차가 커지면 우회 유로를 열어 공급 중단 위험을 줄인다. 우회 시 미여과 오일이 흐를 수 있다."
+      }
+    },
+    {
+      "id": "concept-engine-74",
+      "reason": "열교환 계산 전제",
+      "reference_urls": [],
+      "before": {
+        "question": "정상상태 냉각기에서 질량유량 0.05kg/s, 정압비열 1kJ/(kg·K), 온도 감소 60K이고 축일 등의 변화가 없을 때 제거 열전달률은 (    )이다.",
+        "choices": [
+          "0.3kW",
+          "3kW",
+          "6kW",
+          "30kW"
+        ],
+        "answer": 2,
+        "explanation": "0.05×1×60=3kJ/s이다."
+      },
+      "after": {
+        "question": "정상상태 냉각기에서 질량유량 0.05kg/s, 정압비열 1kJ/(kg·K), 온도 감소 60K이고 축일과 운동·위치에너지 변화를 무시할 때 제거 열전달률은 (    )이다.",
+        "choices": [
+          "0.3kW",
+          "3kW",
+          "6kW",
+          "30kW"
+        ],
+        "answer": 2,
+        "explanation": "제거 열전달률의 크기=질량유량×정압비열×온도 감소량=0.05×1×60=3kJ/s=3kW이다."
+      }
+    },
+    {
+      "id": "concept-engine-87",
+      "reason": "압력 기준 일치",
+      "reference_urls": [],
+      "before": {
+        "question": "ECU의 과급압 표시값을 비교 검증할 때 실제 압력을 확인하는 장비는 (    )이다.",
+        "choices": [
+          "스파크 테스터",
+          "교정된 압력계",
+          "청진기",
+          "토크 렌치"
+        ],
+        "answer": 2,
+        "explanation": "외부 실측 압력과 센서 표시값은 동일 조건에서 비교한다."
+      },
+      "after": {
+        "question": "ECU의 과급압 표시값을 비교 검증할 때 실제 압력을 확인하는 장비는 (    )이다.",
+        "choices": [
+          "스파크 테스터",
+          "교정된 압력계",
+          "청진기",
+          "토크 렌치"
+        ],
+        "answer": 2,
+        "explanation": "외부 실측 압력과 ECU 표시값은 같은 운전 조건·측정 위치·압력 기준에서 비교한다. 절대압과 게이지압을 구분한다."
+      }
+    },
+    {
+      "id": "concept-engine-94",
+      "reason": "조사 오류",
+      "reference_urls": [],
+      "before": {
+        "question": "디젤 기관에서 흡입 공기량이 부족하면 불완전 연소에 따라 (    )가 증가할 수 있다.",
+        "choices": [
+          "매연",
+          "냉각수량",
+          "압축비",
+          "점화 전압"
+        ],
+        "answer": 1,
+        "explanation": "흡기 부족은 디젤 매연 증가의 원인 후보다."
+      },
+      "after": {
+        "question": "디젤 기관에서 흡입 공기량이 부족하면 불완전 연소로 인해 증가할 수 있는 것은 (    )이다.",
+        "choices": [
+          "매연",
+          "냉각수량",
+          "압축비",
+          "점화 전압"
+        ],
+        "answer": 1,
+        "explanation": "흡기 부족은 디젤 매연 증가의 원인 후보다."
+      }
+    },
+    {
+      "id": "concept-engine-96",
+      "reason": "저유압 경고 안전 대응",
+      "reference_urls": [
+        "https://ownersmanual.hyundai.com/full_webhelp/DN8HEV/2025/en_US/ide8959592e24.html"
+      ],
+      "before": {
+        "question": "오일 압력 센서의 전기적 파형과 별도로 윤활계통의 실제 압력을 확인하는 장비는 (    )이다.",
+        "choices": [
+          "점화 2차 프로브",
+          "연료 노즐 테스터",
+          "오일압력 게이지",
+          "냉매 회수기"
+        ],
+        "answer": 3,
+        "explanation": "전기 신호만으로 실제 유압을 확정하지 않는다."
+      },
+      "after": {
+        "question": "오일 압력 센서의 전기적 파형과 별도로 윤활계통의 실제 압력을 확인하는 장비는 (    )이다.",
+        "choices": [
+          "점화 2차 프로브",
+          "연료 노즐 테스터",
+          "오일압력 게이지",
+          "냉매 회수기"
+        ],
+        "answer": 3,
+        "explanation": "저유압 경고 시 안전하게 정차하고 엔진을 정지한다. 정비 단계에서 지정 조건의 압력계로 실압을 확인하며 전기 신호만으로 확정하지 않는다."
+      }
+    },
+    {
+      "id": "concept-engine-113",
+      "reason": "환원 생성물 명확화",
+      "reference_urls": [],
+      "before": {
+        "question": "삼원촉매에서 NOx의 산소를 제거하는 과정은 (    )이다.",
+        "choices": [
+          "환원",
+          "산화",
+          "기화",
+          "응고"
+        ],
+        "answer": 1,
+        "explanation": "NOx 환원은 질소 성분의 생성을 돕는다."
+      },
+      "after": {
+        "question": "삼원촉매에서 NOx의 산소를 제거하는 과정은 (    )이다.",
+        "choices": [
+          "환원",
+          "산화",
+          "기화",
+          "응고"
+        ],
+        "answer": 1,
+        "explanation": "활성화된 삼원촉매에서 NOx는 환원 반응으로 주로 질소로 전환된다. CO·HC의 산화 반응과 구별한다."
+      }
+    },
+    {
+      "id": "concept-engine-118",
+      "reason": "문장 명확화",
+      "reference_urls": [],
+      "before": {
+        "question": "공회전이 불안정할 때 스로틀 명령과 실제 개도 외에 불필요한 공기가 들어오는 (    )을 확인한다.",
+        "choices": [
+          "배터리 용량",
+          "흡기 누설",
+          "타이어 마모",
+          "냉매 응축"
+        ],
+        "answer": 2,
+        "explanation": "흡기 누설은 공회전 공기량 제어를 방해할 수 있다."
+      },
+      "after": {
+        "question": "공회전이 불안정할 때 스로틀 명령과 실제 개도 외에 점검할 비정상 공기 유입 경로는 (    )이다.",
+        "choices": [
+          "배터리 용량",
+          "흡기 누설",
+          "타이어 마모",
+          "냉매 응축"
+        ],
+        "answer": 2,
+        "explanation": "흡기 누설은 공회전 공기량 제어를 방해할 수 있다."
+      }
+    },
+    {
+      "id": "concept-engine-121",
+      "reason": "활성 상태 전제",
+      "reference_urls": [
+        "https://www.bosch-mobility.com/en/solutions/exhaust-gas-treatment/switching-type-lambda-sensor/"
+      ],
+      "before": {
+        "question": "정상 협대역 지르코니아 산소 센서에서 상대적으로 높은 전압은 (    )한 배기 상태를 나타낸다.",
+        "choices": [
+          "농후",
+          "희박",
+          "무압력",
+          "무온도"
+        ],
+        "answer": 1,
+        "explanation": "센서 활성 조건에서 농후·희박 변화에 반응한다."
+      },
+      "after": {
+        "question": "활성 온도에 도달한 정상 협대역 지르코니아 산소 센서에서 상대적으로 높은 전압은 (    )한 배기 상태를 나타낸다.",
+        "choices": [
+          "농후",
+          "희박",
+          "무압력",
+          "무온도"
+        ],
+        "answer": 1,
+        "explanation": "활성 상태의 협대역 지르코니아 센서는 높은 전압이 농후, 낮은 전압이 희박에 대응한다. 센서 형식별 해석은 다르다."
+      }
+    },
+    {
+      "id": "concept-engine-149",
+      "reason": "고전압 직접 연결 금지",
+      "reference_urls": [],
+      "before": {
+        "question": "높은 점화 2차 전압 파형 관찰에 사용하는 장비는 정격에 맞는 (    )이다.",
+        "choices": [
+          "측정 프로브",
+          "일반 무정격 전선",
+          "냉각수 호스",
+          "토크 렌치"
+        ],
+        "answer": 1,
+        "explanation": "점화 2차 회로는 지정 절연 측정 픽업이 필요하다."
+      },
+      "after": {
+        "question": "높은 점화 2차 전압 파형 관찰에 사용하는 장비는 정격에 맞는 (    )이다.",
+        "choices": [
+          "측정 프로브",
+          "일반 무정격 전선",
+          "냉각수 호스",
+          "토크 렌치"
+        ],
+        "answer": 1,
+        "explanation": "점화 2차 파형은 해당 전압 정격의 절연 픽업 또는 전용 프로브로 관찰한다. 일반 저전압 프로브를 직접 연결하지 않는다."
+      }
+    }
+  ],
+  "card_changes": [
+    {
+      "id": "auto-card-engine-018",
+      "before": {
+        "bullets": [
+          "엔진의 윤활 경로에 오일을 압송하는 부품은 오일 펌프이다.",
+          "오일 펌프는 윤활에 필요한 유량과 압력을 확보한다."
+        ],
+        "formula": ""
+      },
+      "after": {
+        "bullets": [
+          "엔진의 윤활 경로에 오일을 압송하는 부품은 오일 펌프이다.",
+          "오일 펌프는 윤활유를 공급한다. 실제 압력은 유량, 유로 저항, 오일 점도 및 압력조절 상태에 따라 달라진다."
+        ],
+        "formula": ""
+      }
+    },
+    {
+      "id": "auto-card-engine-019",
+      "before": {
+        "bullets": [
+          "오일 필터의 압력차가 커질 때 우회 유로를 여는 부품은 바이패스 밸브이다.",
+          "필터 막힘 등에서 윤활유 흐름을 유지하는 데 쓰인다."
+        ],
+        "formula": ""
+      },
+      "after": {
+        "bullets": [
+          "오일 필터의 압력차가 커질 때 우회 유로를 여는 부품은 바이패스 밸브이다.",
+          "필터 전후 압력차가 커지면 우회 유로를 열어 공급 중단 위험을 줄인다. 우회 시 미여과 오일이 흐를 수 있다."
+        ],
+        "formula": ""
+      }
+    },
+    {
+      "id": "auto-card-engine-020",
+      "before": {
+        "bullets": [
+          "고온의 가압 냉각계통을 개방할 때 발생할 수 있는 위험은 뜨거운 냉각수 분출이다.",
+          "고온·가압 상태에서는 냉각수가 분출해 화상을 입을 수 있다."
+        ],
+        "formula": ""
+      },
+      "after": {
+        "bullets": [
+          "고온의 가압 냉각계통을 개방할 때 발생할 수 있는 위험은 뜨거운 냉각수 분출이다.",
+          "고온·가압 상태에서는 냉각수와 증기가 분출해 화상을 입을 수 있다. 엔진을 충분히 냉각하고 차량 지침을 따른다."
+        ],
+        "formula": ""
+      }
+    },
+    {
+      "id": "auto-card-engine-021",
+      "before": {
+        "bullets": [
+          "냉각계통의 누설 여부를 지정 압력으로 확인하는 장비는 냉각수 가압 시험기이다.",
+          "냉각회로의 압력 유지 상태를 확인한다."
+        ],
+        "formula": ""
+      },
+      "after": {
+        "bullets": [
+          "충분히 냉각한 엔진의 냉각계통에서 누설 여부를 지정 압력으로 확인하는 장비는 냉각수 가압 시험기이다.",
+          "엔진이 충분히 냉각된 상태에서 제조사 지정 시험압력과 연결 방법에 따라 압력 유지 상태를 확인한다."
+        ],
+        "formula": ""
+      }
+    },
+    {
+      "id": "auto-card-engine-023",
+      "before": {
+        "bullets": [
+          "오일 압력 센서의 전기적 파형과 별도로 윤활계통의 실제 압력을 확인하는 장비는 오일압력 게이지이다.",
+          "전기 신호만으로 실제 유압을 확정하지 않는다."
+        ],
+        "formula": ""
+      },
+      "after": {
+        "bullets": [
+          "오일 압력 센서의 전기적 파형과 별도로 윤활계통의 실제 압력을 확인하는 장비는 오일압력 게이지이다.",
+          "저유압 경고 시 안전하게 정차하고 엔진을 정지한다. 정비 단계에서 지정 조건의 압력계로 실압을 확인하며 전기 신호만으로 확정하지 않는다."
+        ],
+        "formula": ""
+      }
+    },
+    {
+      "id": "auto-card-engine-040",
+      "before": {
+        "bullets": [
+          "터보차저 축의 축방향 하중을 지지하는 베어링은 스러스트 베어링이다.",
+          "스러스트 지지부는 축방향 유격과 관련된다."
+        ],
+        "formula": ""
+      },
+      "after": {
+        "bullets": [
+          "별도 스러스트 지지부가 있는 저널 베어링식 터보차저에서 축방향 하중을 지지하는 베어링은 스러스트 베어링이다.",
+          "스러스트 베어링은 축방향 하중을 지지한다. 볼베어링식은 반경·축방향 지지 기능을 통합할 수 있다."
+        ],
+        "formula": ""
+      }
+    },
+    {
+      "id": "auto-card-engine-041",
+      "before": {
+        "bullets": [
+          "터보차저 축의 반경방향을 지지하는 대표 부품은 저널 베어링이다.",
+          "저널 베어링은 축의 반경방향 지지에 사용된다."
+        ],
+        "formula": ""
+      },
+      "after": {
+        "bullets": [
+          "저널 베어링식 터보차저에서 축의 반경방향을 지지하는 부품은 저널 베어링이다.",
+          "저널 베어링은 축의 반경방향을 지지한다. 다른 베어링 형식에 동일한 구조를 일반화하지 않는다."
+        ],
+        "formula": ""
+      }
+    },
+    {
+      "id": "auto-card-engine-049",
+      "before": {
+        "bullets": [
+          "삼원촉매는 CO·HC 산화와 NOx 환원으로 배출가스를 정화한다.",
+          "CO와 HC는 산화되고 NOx는 환원된다.",
+          "NOx 환원은 질소 성분의 생성을 돕는다."
+        ],
+        "formula": ""
+      },
+      "after": {
+        "bullets": [
+          "삼원촉매는 CO·HC 산화와 NOx 환원으로 배출가스를 정화한다.",
+          "CO와 HC는 산화되고 NOx는 환원된다.",
+          "활성화된 삼원촉매에서 NOx는 환원 반응으로 주로 질소로 전환된다. CO·HC의 산화 반응과 구별한다."
+        ],
+        "formula": ""
+      }
+    },
+    {
+      "id": "auto-card-engine-054",
+      "before": {
+        "bullets": [
+          "DPF는 매연 입자를 포집하며 재생으로 가연성 그을음을 줄인다.",
+          "재생 시 배기온도 상승으로 그을음 산화를 돕는다.",
+          "회분은 일반적인 그을음 산화 재생으로 제거되지 않는다."
+        ],
+        "formula": ""
+      },
+      "after": {
+        "bullets": [
+          "DPF는 매연 입자를 포집하며 재생으로 가연성 그을음을 줄인다.",
+          "DPF 재생은 포집된 그을음을 산화한다. 능동 재생은 배기온도를 높일 수 있지만 모든 재생이 별도 가열을 필요로 하는 것은 아니다.",
+          "회분은 일반적인 그을음 산화 재생으로 제거되지 않는다."
+        ],
+        "formula": ""
+      }
+    },
+    {
+      "id": "auto-card-engine-062",
+      "before": {
+        "bullets": [
+          "배기 산소 센서의 신호는 ECU의 공연비 제어에 활용된다.",
+          "배기 산소 정보로 혼합비 상태를 판단한다.",
+          "산소 센서 정보는 연료 혼합비 피드백에 사용된다.",
+          "촉매에 들어가기 전 배기가스의 산소 상태를 감지한다.",
+          "협대역 센서는 일반적으로 낮은 전압이 희박, 높은 전압이 농후에 대응한다.",
+          "센서 활성 조건에서 농후·희박 변화에 반응한다.",
+          "활성 온도와 시험 조건이 파형 판단에 중요하다."
+        ],
+        "formula": ""
+      },
+      "after": {
+        "bullets": [
+          "배기 산소 센서의 신호는 ECU의 공연비 제어에 활용된다.",
+          "배기 산소 정보로 혼합비 상태를 판단한다.",
+          "산소 센서 정보는 연료 혼합비 피드백에 사용된다.",
+          "촉매에 들어가기 전 배기가스의 산소 상태를 감지한다.",
+          "정상 활성 상태의 협대역 지르코니아 센서는 낮은 전압이 희박, 높은 전압이 농후에 대응한다. 광대역 센서에 같은 전압 기준을 적용하지 않는다.",
+          "활성 상태의 협대역 지르코니아 센서는 높은 전압이 농후, 낮은 전압이 희박에 대응한다. 센서 형식별 해석은 다르다.",
+          "활성 온도와 시험 조건이 파형 판단에 중요하다."
+        ],
+        "formula": ""
+      }
+    },
+    {
+      "id": "auto-card-engine-064",
+      "before": {
+        "bullets": [
+          "디젤 기관에서 흡입 공기량이 부족하면 불완전 연소에 따라 매연가 증가할 수 있다.",
+          "흡기 부족은 디젤 매연 증가의 원인 후보다."
+        ],
+        "formula": ""
+      },
+      "after": {
+        "bullets": [
+          "디젤 기관에서 흡입 공기량이 부족하면 불완전 연소로 매연이 증가할 수 있다.",
+          "흡기 부족은 디젤 매연 증가의 원인 후보다."
+        ],
+        "formula": ""
+      }
+    },
+    {
+      "id": "auto-card-engine-066",
+      "before": {
+        "bullets": [
+          "점화 방전의 발생 여부를 확인하는 전용 시험기는 스파크 테스터이다.",
+          "점화 계통의 방전을 지정 방식으로 확인한다."
+        ],
+        "formula": ""
+      },
+      "after": {
+        "bullets": [
+          "점화 방전의 발생 여부를 확인하는 전용 시험기는 스파크 테스터이다.",
+          "점화 방전 여부는 제조사가 지정한 정격의 전용 스파크 테스터와 안전 절차로 확인한다."
+        ],
+        "formula": ""
+      }
+    },
+    {
+      "id": "auto-card-engine-067",
+      "before": {
+        "bullets": [
+          "실린더에 공기를 공급하여 누설 경로를 찾는 시험은 압축누설 시험이다.",
+          "압축압력 저하의 원인을 누설 경로로 구분한다.",
+          "흡기측 누설은 흡기 밸브와 시트 기밀 문제의 단서다."
+        ],
+        "formula": ""
+      },
+      "after": {
+        "bullets": [
+          "실린더에 공기를 공급하여 누설 경로를 찾는 시험은 압축누설 시험이다.",
+          "지정 압축상사점과 안전 고정 조건에서 압축 공기를 공급해 누설 경로를 구분한다. 공기압에 의한 엔진 회전에 주의한다.",
+          "흡기측 누설은 흡기 밸브와 시트 기밀 문제의 단서다."
+        ],
+        "formula": ""
+      }
+    },
+    {
+      "id": "auto-card-engine-075",
+      "before": {
+        "bullets": [
+          "OBD 코드 P0171이 나타내는 혼합기 상태는 뱅크 1의 희박이다.",
+          "P0171은 뱅크 1 혼합기가 희박한 상태를 뜻한다."
+        ],
+        "formula": ""
+      },
+      "after": {
+        "bullets": [
+          "P0171은 뱅크 1의 혼합기가 희박하다고 감지된 상태를 뜻한다.",
+          "P0171은 뱅크 1 혼합기가 희박한 상태를 뜻한다."
+        ],
+        "formula": ""
+      }
+    },
+    {
+      "id": "auto-card-engine-082",
+      "before": {
+        "bullets": [
+          "ECU의 과급압 표시값을 비교 검증할 때 실제 압력을 확인하는 장비는 교정된 압력계이다.",
+          "외부 실측 압력과 센서 표시값은 동일 조건에서 비교한다.",
+          "목표값과 실측값의 차이를 진단 단서로 사용한다."
+        ],
+        "formula": ""
+      },
+      "after": {
+        "bullets": [
+          "ECU의 과급압 표시값을 비교 검증할 때 실제 압력을 확인하는 장비는 교정된 압력계이다.",
+          "외부 실측 압력과 ECU 표시값은 같은 운전 조건·측정 위치·압력 기준에서 비교한다. 절대압과 게이지압을 구분한다.",
+          "목표값과 실측값의 차이를 진단 단서로 사용한다."
+        ],
+        "formula": ""
+      }
+    },
+    {
+      "id": "auto-card-engine-087",
+      "before": {
+        "bullets": [
+          "공회전이 불안정할 때 스로틀 명령과 실제 개도 외에 불필요한 공기가 들어오는 흡기 누설을 확인한다.",
+          "흡기 누설은 공회전 공기량 제어를 방해할 수 있다."
+        ],
+        "formula": ""
+      },
+      "after": {
+        "bullets": [
+          "공회전이 불안정할 때 스로틀 명령과 실제 개도 외에 흡기 누설을 점검한다.",
+          "흡기 누설은 공회전 공기량 제어를 방해할 수 있다."
+        ],
+        "formula": ""
+      }
+    },
+    {
+      "id": "auto-card-engine-098",
+      "before": {
+        "bullets": [
+          "기하학적 압축비는 600÷60=10이다.",
+          "압축비는 하사점의 전체 체적을 상사점의 연소실 체적으로 나눈 값이다. 500÷50=10이다. 지문 값은 전체 체적이다."
+        ],
+        "formula": "압축비 = 압축 전 체적 ÷ 압축 후 체적"
+      },
+      "after": {
+        "bullets": [
+          "기하학적 압축비는 600÷60=10이다.",
+          "압축비는 하사점의 전체 체적을 상사점의 연소실 체적으로 나눈 값이다. 500÷50=10이다. 지문 값은 전체 체적이다."
+        ],
+        "formula": "압축비 = 하사점 전체 체적 ÷ 상사점 체적"
+      }
+    },
+    {
+      "id": "auto-card-engine-099",
+      "before": {
+        "bullets": [
+          "0.05×1×60=3kJ/s이다.",
+          "정상상태에서 축일과 운동·위치에너지 변화를 무시하면 제거 열전달률의 크기는 질량유량×정압비열×온도차이다. 0.04×1×75=3kJ/s=3kW이다."
+        ],
+        "formula": "Q̇ = ṁ × cp × ΔT"
+      },
+      "after": {
+        "bullets": [
+          "제거 열전달률의 크기=질량유량×정압비열×온도 감소량=0.05×1×60=3kJ/s=3kW이다.",
+          "정상상태에서 축일과 운동·위치에너지 변화를 무시하면 제거 열전달률의 크기는 질량유량×정압비열×온도차이다. 0.04×1×75=3kJ/s=3kW이다."
+        ],
+        "formula": "|Q̇| = ṁ × cp × |ΔT| (지정 정상상태 조건)"
+      }
+    },
+    {
+      "id": "auto-card-engine-103",
+      "before": {
+        "bullets": [
+          "해당 구조에서 필요한 두께 증가량은 0.35−0.25=0.10mm이다.",
+          "간극을 0.15mm 줄이기 위해 심을 그만큼 두껍게 하는 계산이다."
+        ],
+        "formula": "심 두께 증가량 = 측정 간극 − 목표 간극"
+      },
+      "after": {
+        "bullets": [
+          "해당 구조에서 필요한 두께 증가량은 0.35−0.25=0.10mm이다.",
+          "간극을 0.15mm 줄이기 위해 심을 그만큼 두껍게 하는 계산이다."
+        ],
+        "formula": "새 심 두께 = 기존 심 두께 + 측정 간극 − 목표 간극"
+      }
+    }
+  ],
+  "diagram_changes": [
+    "auto-card-engine-004",
+    "auto-card-engine-016",
+    "auto-card-engine-033",
+    "auto-card-engine-036"
+  ],
+  "calculation_checks": [
+    {
+      "id": "concept-engine-41",
+      "expected": 12,
+      "actual": "12kPa"
+    },
+    {
+      "id": "concept-engine-70",
+      "expected": 1600,
+      "actual": "1,600cm³"
+    },
+    {
+      "id": "concept-engine-71",
+      "expected": 1.8,
+      "actual": "1.8"
+    },
+    {
+      "id": "concept-engine-72",
+      "expected": 50,
+      "actual": "50kPa"
+    },
+    {
+      "id": "concept-engine-73",
+      "expected": 10,
+      "actual": "10:1"
+    },
+    {
+      "id": "concept-engine-74",
+      "expected": 3,
+      "actual": "3kW"
+    },
+    {
+      "id": "concept-engine-76",
+      "expected": 0.060000000000002274,
+      "actual": "0.06mm"
+    },
+    {
+      "id": "concept-engine-77",
+      "expected": 20,
+      "actual": "20%"
+    },
+    {
+      "id": "concept-engine-90",
+      "expected": 0.09999999999999998,
+      "actual": "0.10mm"
+    },
+    {
+      "id": "concept-engine-91",
+      "expected": 1200,
+      "actual": "1,200Hz"
+    },
+    {
+      "id": "concept-engine-151",
+      "expected": 400,
+      "actual": "400cm³"
+    },
+    {
+      "id": "concept-engine-152",
+      "expected": 500,
+      "actual": "500cm³"
+    },
+    {
+      "id": "concept-engine-153",
+      "expected": 550,
+      "actual": "550cm³"
+    },
+    {
+      "id": "concept-engine-154",
+      "expected": 600,
+      "actual": "600cm³"
+    },
+    {
+      "id": "concept-engine-155",
+      "expected": 180,
+      "actual": "180kPa"
+    },
+    {
+      "id": "concept-engine-156",
+      "expected": 150,
+      "actual": "150kPa"
+    },
+    {
+      "id": "concept-engine-157",
+      "expected": 198,
+      "actual": "198kPa"
+    },
+    {
+      "id": "concept-engine-158",
+      "expected": 220.00000000000003,
+      "actual": "220kPa"
+    },
+    {
+      "id": "concept-engine-159",
+      "expected": 160,
+      "actual": "160kPa"
+    },
+    {
+      "id": "concept-engine-160",
+      "expected": 140,
+      "actual": "140kPa"
+    },
+    {
+      "id": "concept-engine-161",
+      "expected": 180,
+      "actual": "180kPa"
+    },
+    {
+      "id": "concept-engine-162",
+      "expected": 150,
+      "actual": "150kPa"
+    },
+    {
+      "id": "concept-engine-163",
+      "expected": 50,
+      "actual": "50cm³"
+    },
+    {
+      "id": "concept-engine-164",
+      "expected": 60,
+      "actual": "60cm³"
+    },
+    {
+      "id": "concept-engine-165",
+      "expected": 75,
+      "actual": "75cm³"
+    },
+    {
+      "id": "concept-engine-166",
+      "expected": 60,
+      "actual": "60cm³"
+    },
+    {
+      "id": "concept-engine-167",
+      "expected": 50,
+      "actual": "50K"
+    },
+    {
+      "id": "concept-engine-168",
+      "expected": 50,
+      "actual": "50K"
+    },
+    {
+      "id": "concept-engine-169",
+      "expected": 50,
+      "actual": "50K"
+    },
+    {
+      "id": "concept-engine-170",
+      "expected": 50,
+      "actual": "50K"
+    },
+    {
+      "id": "concept-engine-171",
+      "expected": 0.03999999999999915,
+      "actual": "0.04mm"
+    },
+    {
+      "id": "concept-engine-172",
+      "expected": 0.030000000000001137,
+      "actual": "0.03mm"
+    },
+    {
+      "id": "concept-engine-173",
+      "expected": 0.05000000000000071,
+      "actual": "0.05mm"
+    },
+    {
+      "id": "concept-engine-174",
+      "expected": 0.05999999999999872,
+      "actual": "0.06mm"
+    },
+    {
+      "id": "concept-engine-175",
+      "expected": 30,
+      "actual": "30g/s"
+    },
+    {
+      "id": "concept-engine-176",
+      "expected": 30,
+      "actual": "30g/s"
+    },
+    {
+      "id": "concept-engine-177",
+      "expected": 30,
+      "actual": "30g/s"
+    },
+    {
+      "id": "concept-engine-178",
+      "expected": 30,
+      "actual": "30g/s"
+    },
+    {
+      "id": "concept-engine-179",
+      "expected": 70,
+      "actual": "70%"
+    },
+    {
+      "id": "concept-engine-180",
+      "expected": 75,
+      "actual": "75%"
+    },
+    {
+      "id": "concept-engine-181",
+      "expected": 60,
+      "actual": "60%"
+    },
+    {
+      "id": "concept-engine-182",
+      "expected": 75,
+      "actual": "75%"
+    },
+    {
+      "id": "concept-engine-183",
+      "expected": 900,
+      "actual": "900rpm"
+    },
+    {
+      "id": "concept-engine-184",
+      "expected": 1200,
+      "actual": "1200rpm"
+    },
+    {
+      "id": "concept-engine-185",
+      "expected": 1000.0000000000001,
+      "actual": "1000rpm"
+    },
+    {
+      "id": "concept-engine-186",
+      "expected": 1200,
+      "actual": "1200rpm"
+    },
+    {
+      "id": "concept-engine-187",
+      "expected": 16.666666666666664,
+      "actual": "16.667%"
+    },
+    {
+      "id": "concept-engine-188",
+      "expected": 20,
+      "actual": "20%"
+    },
+    {
+      "id": "concept-engine-189",
+      "expected": 25,
+      "actual": "25%"
+    },
+    {
+      "id": "concept-engine-190",
+      "expected": 30,
+      "actual": "30%"
+    },
+    {
+      "id": "concept-engine-191",
+      "expected": 9,
+      "actual": "9kPa"
+    },
+    {
+      "id": "concept-engine-192",
+      "expected": 12,
+      "actual": "12kPa"
+    },
+    {
+      "id": "concept-engine-193",
+      "expected": 12,
+      "actual": "12kPa"
+    },
+    {
+      "id": "concept-engine-194",
+      "expected": 10,
+      "actual": "10kPa"
+    },
+    {
+      "id": "concept-engine-195",
+      "expected": 0.15000000000000002,
+      "actual": "0.15mm"
+    },
+    {
+      "id": "concept-engine-196",
+      "expected": 0.09999999999999998,
+      "actual": "0.1mm"
+    },
+    {
+      "id": "concept-engine-197",
+      "expected": 0.19999999999999998,
+      "actual": "0.2mm"
+    },
+    {
+      "id": "concept-engine-198",
+      "expected": 0.15000000000000002,
+      "actual": "0.15mm"
+    },
+    {
+      "id": "concept-engine-199",
+      "expected": 1500,
+      "actual": "1500rpm"
+    },
+    {
+      "id": "concept-engine-200",
+      "expected": 1800,
+      "actual": "1800rpm"
+    }
+  ],
+  "page_counts": {
+    "engine": 29,
+    "chassis": 23,
+    "electrical": 28,
+    "eco": 28
+  },
+  "limitations": "Existing 200 concept texts, choices, answers and explanations and 105 card texts and formulas reviewed. Notes derived from cards, page grouping recomputed; 5 engine SVG source diagrams inspected, not independently visually rendered. Technical sources selectively checked; not independent expert verification. Existing exam source images and official answer keys pending. Card coverage representative, not one card per numerical variant."
+}

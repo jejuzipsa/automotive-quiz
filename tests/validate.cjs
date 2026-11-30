@@ -147,3 +147,11 @@ console.log("PASS: separate expected/concept manifest, 720 additional rotation r
  for(const q of engine.filter(q=>q.review.status==="hold"))assert.ok(q.review.study_explanation&&q.review.study_explanation.trim());
  for(const c of audit.changes){const q=map.get(c.id);assert.ok(q);assert.equal(q.review.status,c.status);assert.equal(q.answer,c.answer);assert.equal(q.review.study_explanation,c.after);assert.equal(q.answer,q.review.source_answer);}
 }
+
+// Targeted engine study material review: current quiz data matches the correction record.
+{
+ const a=JSON.parse(read("data/qa/engine-learning-material-review-20261130.json")),qs=JSON.parse(read("data/concept.json")),map=new Map(qs.map(q=>[q.id,q]));
+ assert.equal(a.concept_screened,200);assert.equal(a.cards_screened,105);assert.equal(a.concept_changes.length,18);assert.equal(a.calculation_checks.length,60);
+ for(const c of a.concept_changes){const q=map.get(c.id);assert.ok(q&&q.subject==="engine");for(const k of ["question","choices","answer","explanation"])assert.deepEqual(q[k],c.after[k]);assert.equal(c.before.answer,c.after.answer);assert.equal(c.before.choices[c.before.answer-1],q.choices[q.answer-1]);}
+ for(const c of a.calculation_checks){const q=map.get(c.id);assert.ok(q);assert.equal(q.choices[q.answer-1],c.actual);assert.ok(Math.abs(parseFloat(c.actual.replace(/,/g,""))-c.expected)<=0.001);}
+}
